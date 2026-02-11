@@ -1,0 +1,25 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "src/assets/fonts/BalooBhai2-Bold.ttf",
+      "sha1": "92900229c574354eac7e42355b00f4732d304069"
+    },
+    {
+      "path": "src/assets/fonts/BalooBhai2-ExtraBold.ttf",
+      "sha1": "4d84bb0fdeb12e57832c99b05d659c38ca388cda"
+    },
+    {
+      "path": "src/assets/fonts/BalooBhai2-Medium.ttf",
+      "sha1": "5e0ff453e26152bf79e8ad50d8864f8a8ee2fd20"
+    },
+    {
+      "path": "src/assets/fonts/BalooBhai2-Regular.ttf",
+      "sha1": "3b93aaee99b1d2c79852c2e890307920156257e7"
+    },
+    {
+      "path": "src/assets/fonts/BalooBhai2-SemiBold.ttf",
+      "sha1": "a5bb8f0c372fef3b0cf1b1ac19b626c88fa7a24b"
+    }
+  ]
+}

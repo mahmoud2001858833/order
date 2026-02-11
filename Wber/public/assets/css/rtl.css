@@ -1,0 +1,53 @@
+[dir='rtl'] .page-breadcrumb .breadcrumb { justify-content: flex-end; }
+[dir='rtl'] .page-breadcrumb .breadcrumb .breadcrumb-item + .breadcrumb-item { padding-right: .5rem; padding-left: 0; }
+[dir='rtl'] .page-breadcrumb .ms-auto { margin-left: 0 !important; margin-right: auto !important; }
+/* RTL overrides loaded only when dir="rtl" */
+[dir='rtl'] .sidebar-wrapper .sidebar-nav .metismenu a {
+  justify-content: right;
+}
+
+[dir='rtl'] .sidebar-wrapper .sidebar-nav .metismenu a .menu-title {
+  margin-right: 10px;
+  margin-left: 0;
+}
+
+[dir='rtl'] .sidebar-wrapper .sidebar-nav .metismenu ul a {
+  padding: 6px 20px 6px 15px;
+}
+
+[dir='rtl'] .sidebar-wrapper .sidebar-nav .metismenu ul a i {
+  margin-left: 5px;
+  margin-right: 0;
+}
+
+[dir='rtl'] .main-wrapper .main-content .breadcrumb-title {
+  border-left: 1.5px solid #aaa4a4;
+  border-right: 0;
+}
+
+[dir='rtl'] .main-wrapper .main-content .page-breadcrumb .breadcrumb-item + .breadcrumb-item::before {
+  padding-left: .5rem;
+  padding-right: 0;
+  font-family: 'Material Icons Outlined';
+  content: "\e5cb"; /* chevron_left */
+}
+
+/* Align dropdown caret and language menu */
+[dir='rtl'] .top-header .navbar .dropdown-menu::after {
+  left: 16px;
+  right: auto;
+}
+[dir='rtl'] .top-header .navbar .dropdown-menu { transform-origin: top left; }
+
+/* Move sidebar to the right in RTL */
+[dir='rtl'] .sidebar-wrapper { left: auto; right: 0; border-left: 1px solid var(--bs-border-color); border-right: 0; }
+[dir='rtl'] .top-header .navbar { left: 0; right: 260px; }
+[dir='rtl'] .main-wrapper { margin-right: 260px; margin-left: 0; }
+[dir='rtl'] .page-footer { left: 0; right: 260px; }
+
+/* Toggled (collapsed) sidebar adjustments */
+[dir='rtl'] .toggled .top-header .navbar { right: 70px; left: 0; }
+[dir='rtl'] .toggled .main-wrapper { margin-right: 70px; }
+[dir='rtl'] .toggled .page-footer { right: 70px; left: 0; }
+
+

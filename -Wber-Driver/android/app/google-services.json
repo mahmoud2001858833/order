@@ -1,0 +1,87 @@
+{
+  "project_info": {
+    "project_number": "356285731745",
+    "firebase_url": "https://wober-987b6-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "wober-987b6",
+    "storage_bucket": "wober-987b6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:356285731745:android:811f9a5f30e3879d3bb1e0",
+        "android_client_info": {
+          "package_name": "com.dravo_driver.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUxUvW8wchxX-NVl0mDn0QM9iuEZFJzQo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:356285731745:android:bbf7a33f9596298d3bb1e0",
+        "android_client_info": {
+          "package_name": "com.dravo_user.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUxUvW8wchxX-NVl0mDn0QM9iuEZFJzQo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:356285731745:android:8b96b886e13be7ba3bb1e0",
+        "android_client_info": {
+          "package_name": "com.wber"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUxUvW8wchxX-NVl0mDn0QM9iuEZFJzQo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:356285731745:android:0108edae926e497d3bb1e0",
+        "android_client_info": {
+          "package_name": "com.wber_driver"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUxUvW8wchxX-NVl0mDn0QM9iuEZFJzQo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

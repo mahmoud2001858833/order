@@ -1,0 +1,588 @@
+{
+  "auth": {
+    "signIn": {
+      "title": "Sign in",
+      "emailOrPhonePlaceholder": "Phone Number",
+      "passwordPlaceholder": "Enter Your Password",
+      "forgotPassword": "Forget password?",
+      "signInButton": "Sign In",
+      "dontHaveAccount": "Don't have an account?",
+      "signUpLink": "Sign Up",
+      "fillAllFields": "Please fill in all fields"
+    },
+    "signUp": {
+      "title": "Sign up",
+      "fullNamePlaceholder": "Full Name",
+      "emailPlaceholder": "Email (Optional)",
+      "phonePlaceholder": "Your mobile number",
+      "passwordPlaceholder": "Enter Your Password",
+      "confirmPasswordPlaceholder": "Confirm Password",
+      "passwordRequirement": "Atleast 1 number or a special character",
+      "termsText": "By signing up, you agree to the",
+      "termsOfService": "Terms of service",
+      "and": "and",
+      "privacyPolicy": "Privacy policy",
+      "signUpButton": "Sign Up",
+      "alreadyHaveAccount": "Already have an account?",
+      "signInLink": "Sign in",
+      "enterFullName": "Please enter full name",
+      "enterPhoneNumber": "Please enter phone number",
+      "agreeToTerms": "You must agree to the terms and conditions",
+      "enterPassword": "Please enter a password",
+      "passwordTooShort": "Password must be at least 8 characters long",
+      "passwordRequirementError": "Password must contain at least 1 number or a special character",
+      "passwordsDoNotMatch": "Passwords do not match",
+      "referralCodePlaceholder": "Affiliate Code (Optional)",
+      "enterReferralCode": "Please enter affiliate code",
+      "errorTitle": "Error",
+      "errorMessage": "An error occurred while signing up. Please try again."
+    },
+    "verification": {
+      "title": "Phone verification",
+      "subtitle": "Enter your OTP code",
+      "backButton": "← Back",
+      "didntReceiveCode": "Didn't receive code?",
+      "resendAgain": "Resend again",
+      "verifyButton": "Verify",
+      "enterCompleteOTP": "Please enter the complete OTP code",
+      "verificationFailed": "Verification failed. Please try again.",
+      "otpResent": "OTP code has been resent",
+      "otpResendFailed": "Failed to resend OTP. Please try again."
+    },
+    "setPassword": {
+      "title": "Set New password",
+      "subtitle": "Set your new password",
+      "passwordPlaceholder": "Enter Your New Password",
+      "confirmPasswordPlaceholder": "Confirm Password",
+      "passwordRequirement": "Atleast 1 number or a special character",
+      "registerButton": "Register",
+      "enterPassword": "Please enter a password",
+      "passwordTooShort": "Password must be at least 8 characters long",
+      "passwordRequirementError": "Password must contain at least 1 number or a special character",
+      "passwordsDoNotMatch": "Passwords do not match",
+      "successTitle": "Success",
+      "accountCreatedSuccess": "Your account has been created successfully!",
+      "okButton": "OK",
+      "errorTitle": "Error",
+      "continue": "Continue",
+      "registrationFailed": "Registration failed. Please try again."
+    },
+    "forgotPassword": {
+      "title": "Forgot Password",
+      "emailOrPhonePlaceholder": "phone number",
+      "sendOTPButton": "Send OTP",
+      "enterEmailOrPhone": "Please enter phone number"
+    }
+  },
+  "trip": {
+    "sos": "SOS",
+    "sosModal": {
+      "title": "Emergency Contact",
+      "subtitle": "Choose who to contact",
+      "emergency": "Emergency Services",
+      "emergencyDesc": "Call 911 for immediate help",
+      "support": "App Support",
+      "supportDesc": "Contact our 24/7 support team",
+      "cancel": "Cancel"
+    },
+    "searching": {
+      "title": "Looking for a driver...",
+      "yourLocation": "Your location",
+      "paymentMethod": "Payment Method",
+      "cancelRide": "Cancel Ride",
+      "cash": "Cash",
+      "wallet": "Wallet",
+      "card": "Card"
+    },
+    "rideTracking": {
+      "driverArriving": "Driver arriving in",
+      "away": "away",
+      "paymentMethod": "Payment Method",
+      "cancelRide": "Cancel Ride",
+      "callDriver": "Call Driver",
+      "messageDriver": "Message Driver",
+      "callingDriver": "Calling",
+      "openingWhatsApp": "Opening WhatsApp...",
+      "whatsappGreeting": "Hello!",
+      "cash": "Cash",
+      "wallet": "Wallet",
+      "card": "Card"
+    },
+    "trackingTrip": {
+      "driverOnWay": "Driver on the way -",
+      "away": "away",
+      "cash": "Cash",
+      "wallet": "Wallet",
+      "card": "Card"
+    },
+    "cancelRide": {
+      "title": "Cancel Ride",
+      "warningText": "Please note: Cancellation fees may apply depending on your ride status.",
+      "instructionTitle": "Why are you cancelling this ride?",
+      "instructionText": "Select a reason below to help us improve our service.",
+      "reasons": {
+        "driverTakingTooLong": "Driver is taking too long",
+        "driverTakingTooLongDesc": "Driver hasn't arrived yet",
+        "driverWrongDirection": "Driver went wrong direction",
+        "driverWrongDirectionDesc": "Driver is heading the wrong way",
+        "needToCancel": "I need to cancel",
+        "needToCancelDesc": "Changed my mind about the ride",
+        "driverBehavior": "Driver behavior",
+        "driverBehaviorDesc": "Concerned about driver behavior",
+        "safetyConcern": "Safety concern",
+        "safetyConcernDesc": "Safety or vehicle condition issue",
+        "otherReason": "Other reason",
+        "otherReasonDesc": "Please specify below"
+      },
+      "otherReasonLabel": "Please tell us more",
+      "otherReasonPlaceholder": "Provide details about your reason...",
+      "cancellationPolicy": "Cancellation Policy",
+      "freeCancellation": "Free cancellation if cancelled within 2 minutes of booking",
+      "cancellationFee": "Cancellation fee applies after driver arrives",
+      "cancelRideButton": "Cancel Ride",
+      "cancelling": "Cancelling...",
+      "keepRide": "Keep Ride",
+      "selectReasonError": "Please select a reason for cancellation",
+      "provideDetailsError": "Please provide details for your reason",
+      "rideCancelled": "Ride Cancelled",
+      "rideCancelledMessage": "Your ride has been cancelled.",
+      "reason": "Reason:",
+      "okButton": "OK",
+      "genericError": "Failed to cancel trip. Please try again."
+    },
+    "shareTrip": {
+      "title": "Share Trip",
+      "shareWith": "Share with",
+      "shareVia": "Share via",
+      "tripDetails": "Trip Details",
+      "pickupLocation": "Pickup Location",
+      "destinationLocation": "Destination Location",
+      "estimatedFare": "Estimated Fare",
+      "driverName": "Driver Name",
+      "driverPhone": "Driver Phone",
+      "vehicleInfo": "Vehicle Info",
+      "eta": "ETA",
+      "tripId": "Trip ID",
+      "shareMessage": "I'm taking a ride with DRAVO!\n\n📍 Pickup: {pickup}\n🎯 Destination: {destination}\n💰 Estimated Fare: ${fare}\n👨‍💼 Driver: {driverName}\n📱 Driver Phone: {driverPhone}\n🚗 Vehicle: {vehicleInfo}\n⏰ ETA: {eta}\n🆔 Trip ID: {tripId}\n\nTrack my ride in real-time!",
+      "shareOptions": {
+        "whatsapp": "WhatsApp",
+        "sms": "SMS",
+        "email": "Email",
+        "copyLink": "Copy Link",
+        "more": "More"
+      },
+      "copiedToClipboard": "Trip details copied to clipboard",
+      "shareSuccess": "Trip shared successfully",
+      "shareError": "Failed to share trip"
+    },
+    "success": {
+      "title": "Trip Completed!",
+      "subtitle": "Thank you for choosing our service",
+      "tripSummary": "Trip Summary",
+      "pickup": "Pickup Location",
+      "destination": "Destination",
+      "duration": "Trip Duration",
+      "paymentMethod": "Payment Method",
+      "driverInfo": "Driver Information",
+      "reviews": "reviews",
+      "fareSummary": "Fare Summary",
+      "baseFare": "Base Fare",
+      "distance": "Distance Fare",
+      "time": "Time Fare",
+      "total": "Total",
+      "rateDriver": "Rate Driver",
+      "done": "Done"
+    },
+    "rating": {
+      "title": "Rate Your Driver",
+      "subtitle": "How was your trip with {driverName}?",
+      "driverInfo": "Driver Information",
+      "rateExperience": "Rate Your Experience",
+      "ratings": {
+        "poor": "Poor",
+        "fair": "Fair",
+        "good": "Good",
+        "veryGood": "Very Good",
+        "excellent": "Excellent"
+      },
+      "selectTags": "Select Tags (Optional)",
+      "tags": {
+        "friendly": "Friendly",
+        "safe": "Safe Driver",
+        "clean": "Clean Vehicle",
+        "punctual": "Punctual",
+        "helpful": "Helpful",
+        "professional": "Professional"
+      },
+      "addComment": "Add Comment (Optional)",
+      "commentPlaceholder": "Tell us about your experience...",
+      "submit": "Submit Rating",
+      "skip": "Skip",
+      "success": "Thank you for your rating!"
+    }
+  },
+  "settings": {
+    "changePassword": {
+      "title": "Change Password",
+      "description": "Make sure to use a strong password that is unique and different from your previous passwords.",
+      "currentPassword": "Current Password",
+      "currentPasswordPlaceholder": "Enter your current password",
+      "newPassword": "New Password",
+      "newPasswordPlaceholder": "Enter new password",
+      "confirmPassword": "Confirm Password",
+      "confirmPasswordPlaceholder": "Re-enter new password",
+      "strength": "Strength:",
+      "passwordRequirements": "Password Requirements",
+      "atLeast8Chars": "At least 8 characters",
+      "mixCase": "Mix of uppercase and lowercase",
+      "atLeastOneNumber": "At least one number",
+      "atLeastOneSpecial": "At least one special character (!@#$%^&*)",
+      "passwordsMatch": "Passwords match",
+      "passwordsDoNotMatch": "Passwords do not match",
+      "updatePassword": "Update Password",
+      "updating": "Updating...",
+      "cancel": "Cancel",
+      "enterCurrentPassword": "Please enter your current password",
+      "enterNewPassword": "Please enter a new password",
+      "passwordTooShort": "Password must be at least 8 characters",
+      "passwordMustBeDifferent": "New password must be different from current password",
+      "confirmNewPassword": "Please confirm your new password",
+      "passwordsDoNotMatchError": "Passwords do not match",
+      "successTitle": "Success",
+      "passwordChangedSuccess": "Your password has been changed successfully",
+      "okButton": "OK",
+      "errorTitle": "Error",
+      "passwordChangeFailed": "Failed to change password. Please try again.",
+      "strengthLevels": {
+        "weak": "Weak",
+        "fair": "Fair",
+        "good": "Good",
+        "strong": "Strong"
+      }
+    },
+    "privacyPolicy": {
+      "title": "Privacy Policy",
+      "headerText": "Your privacy is important to us",
+      "lastUpdated": "Last updated: January 2024",
+      "footerText": "By using our app, you agree to this privacy policy.",
+      "version": "Version 1.0",
+      "sections": {
+        "informationWeCollect": {
+          "title": "Information We Collect",
+          "content": "We collect information you provide directly to us, such as:\n\n• Personal identification information (name, email, phone number)\n• Location data to provide ride services\n• Payment information for processing transactions\n• Device information and usage analytics\n• Communication records and feedback\n\nThis information helps us provide, improve, and personalize our services."
+        },
+        "disclaimer": {
+          "title": "Disclaimer",
+          "content": "This application is an intermediary technological platform aimed at facilitating communication between users (passengers) and service providers (drivers). The application, its owners, and its operators are not parties to any direct agreement or contractual relationship between the two parties. All transportation services provided through the application are carried out independently by the registered drivers, and the user acknowledges that the application is not responsible for any legal, financial, or compensatory liability arising from: \n\u2022 Any act, negligence, or violation committed by the driver or the user \n\u2022 Traffic accidents, delays, or trip cancellations \n\u2022 Loss or damage of personal belongings \n\u2022 Any dispute that arises between the user and the driver \nThe application also does not guarantee the accuracy, completeness, or continuity of the service, and reserves the right to suspend or terminate the service at any time without prior notice. By using this application, you acknowledge and agree to bear full responsibility for your use of the service and agree to indemnify the management and developers of the application from any direct or indirect claims or damages."
+        },
+        "howWeUseInformation": {
+          "title": "How We Use Your Information",
+          "content": "We use the collected information for:\n\n• Providing and improving our ride-sharing services\n• Processing payments and handling disputes\n• Sending transactional and promotional communications\n• Ensuring account security and fraud prevention\n• Complying with legal obligations\n• Enhancing user experience through analytics\n\nWe never sell your personal information to third parties."
+        },
+        "dataSecurity": {
+          "title": "Data Security",
+          "content": "We implement industry-standard security measures including:\n\n• Encryption of sensitive data in transit and at rest\n• Secure authentication mechanisms\n• Regular security audits and vulnerability assessments\n• Limited access to personal information by authorized personnel\n• Secure password storage using hashing algorithms\n\nHowever, no method of transmission over the internet is 100% secure."
+        },
+        "privacyRights": {
+          "title": "Your Privacy Rights",
+          "content": "You have the right to:\n\n• Access your personal information\n• Correct inaccurate data\n• Request deletion of your account and data\n• Opt-out of marketing communications\n• Download a copy of your data\n• Lodge complaints with relevant authorities\n\nContact our privacy team to exercise these rights."
+        },
+        "cookiesAndTracking": {
+          "title": "Cookies and Tracking",
+          "content": "We use cookies and similar technologies to:\n\n• Remember your preferences\n• Analyze app usage patterns\n• Prevent fraudulent activities\n• Improve user experience\n• Deliver personalized content\n\nYou can control cookie preferences through your device settings."
+        },
+        "thirdPartyServices": {
+          "title": "Third-Party Services",
+          "content": "We may share information with trusted partners:\n\n• Payment processors for transaction handling\n• Analytics providers for service improvement\n• Cloud service providers for data storage\n• Emergency services if legally required\n\nThese partners are contractually obligated to protect your data."
+        },
+        "dataRetention": {
+          "title": "Data Retention",
+          "content": "We retain personal information for:\n\n• As long as needed to provide services\n• Legal and compliance requirements\n• Dispute resolution purposes\n• Account history and transaction records\n\nYou can request data deletion, subject to legal obligations."
+        },
+        "childrensPrivacy": {
+          "title": "Children's Privacy",
+          "content": "Our services are not directed to children under 18. We do not knowingly collect personal information from minors. If we become aware that a child has provided information, we will take steps to delete such information promptly.\n\nParents or guardians concerned about information collection should contact us immediately."
+        },
+        "policyUpdates": {
+          "title": "Policy Updates",
+          "content": "We may update this privacy policy periodically. Changes will be:\n\n• Posted on this screen with update date\n• Notified to you via email for significant changes\n• Effective upon posting unless stated otherwise\n• Subject to your continued use constituting acceptance\n\nReview this policy regularly for updates."
+        },
+        "contact": {
+          "title": "Contact Information",
+          "content": "If you have any questions about this privacy policy or our data practices, please contact us at: Phone: +962775116201, Address: Amman, Jordan. We will respond to your inquiries within 48 hours."
+        }
+      }
+    }
+  },
+  "app": {
+    "currency": "JOD",
+    "noInternetConnection": "No internet connection",
+    "common": {
+      "saved": "Saved"
+    },
+    "feedback": {
+      "title": "Give us a Feedback",
+      "feedbackType": "What type of feedback?",
+      "generalFeedback": "General Feedback",
+      "reportBug": "Report a Bug",
+      "featureRequest": "Feature Request",
+      "experience": "Experience",
+      "rateExperience": "How would you rate your experience?",
+      "feedbackTitle": "Feedback Title",
+      "feedbackTitlePlaceholder": "Enter feedback title",
+      "tellUsMore": "Tell us more (Optional)",
+      "tellUsMorePlaceholder": "Share your thoughts and suggestions...",
+      "addAttachments": "Add Attachments (Optional)",
+      "addPhotoOrFile": "Add Photo or File",
+      "filesAttached": "file(s) attached",
+      "infoMessage": "Your feedback helps us improve the app. Please be as detailed as possible.",
+      "submitFeedback": "Submit Feedback",
+      "submitting": "Submitting...",
+      "cancel": "Cancel",
+      "attachmentAdded": "Image/file added to feedback",
+      "incompleteTitle": "Incomplete",
+      "fillTitleDescription": "Please fill in title and description",
+      "thankYou": "Thank You!",
+      "feedbackSubmitted": "Your feedback has been submitted successfully. We appreciate your input!",
+      "okButton": "OK"
+    },
+    "home": {
+      "destinationLocation": "Destination Location",
+      "pickupLocation": "Pickup Location",
+      "searchDestination": "Search destination...",
+      "searchPickup": "Search pickup location...",
+      "recentDestinations": "Recent Destinations",
+      "recentPickups": "Recent Pickups",
+      "startingLocation": "Starting Location",
+      "change": "Change",
+      "enterCouponCode": "Enter coupon code",
+      "apply": "Apply",
+      "confirmPickup": "Confirm Pickup",
+      "pleaseSelectVehicle": "Please select a vehicle type",
+      "pleaseSetLocations": "Please set pickup and destination locations",
+      "loadingMap": "Loading map...",
+      "destination": "Destination",
+      "pickup": "Pickup",
+      "error": "Error",
+      "ETA_error": "Unable to calculate ETA. Please try again.",
+      "vehicleTypes": {
+        "economy": "Economy",
+        "comfort": "Comfort",
+        "premium": "Premium"
+      },
+      "paymentMethods": {
+        "cash": "Cash",
+        "card": "Card",
+        "wallet": "Wallet"
+      },
+      "chooseFromMap": "Choose from Map"
+    },
+    "locationPicker": {
+      "permissionTitle": "Location Permission",
+      "permissionMessage": "This app needs access to your location to find nearby locations.",
+      "permissionAskLater": "Ask Me Later",
+      "permissionDeny": "Deny",
+      "permissionAllow": "Allow",
+      "permissionDeniedTitle": "Permission Denied",
+      "permissionDeniedMessage": "Cannot access location.",
+      "errorTitle": "Error",
+      "locationError": "Unable to get location.",
+      "locationUnavailableTitle": "Location Unavailable",
+      "locationUnavailableMessage": "Unable to get current location. Please try again.",
+      "noLocationSelectedTitle": "No Location Selected",
+      "noLocationSelectedMessage": "Please select a location on the map or use current location.",
+      "done": "Done",
+      "selectedLocationMarker": "Selected Location"
+    },
+    "myAccount": {
+      "title": "My Account",
+      "name": "Name",
+      "email": "Email",
+      "phoneNumber": "Phone number",
+      "password": "Password",
+      "privacyPolicy": "Privacy Policy",
+      "logout": "Logout",
+      "logoutConfirm": "Are you sure you want to logout?",
+      "cancel": "Cancel",
+      "save": "Save",
+      "nameCannotBeEmpty": "Name cannot be empty",
+      "enterValidEmail": "Please enter a valid email address",
+      "phoneCannotBeEmpty": "Phone number cannot be empty",
+      "error": "Error",
+      "deleteAccount": "Delete Account",
+      "deleteAccountConfirm": "Are you sure you want to delete your account? This action cannot be undone."
+    },
+    "myCoupons": {
+      "title": "My Coupons",
+      "availableCoupons": "Used Coupons",
+      "copyCode": "Copy Code",
+      "useNow": "Use Now",
+      "used": "Used",
+      "couponApplied": "Coupon Applied",
+      "couponAppliedMessage": "Your coupon \"{title}\" has been applied!",
+      "noCouponsAvailable": "No Coupons Used",
+      "checkBackLater": "Check back later for exclusive offers and discounts",
+      "fixed": "Fixed",
+      "percentage": "Percentage",
+      "free": "Free",
+      "minTripAmount": "Minimum trip amount",
+      "value": "Value",
+      "code": "Code"
+    },
+    "myRides": {
+      "title": "My rides",
+      "pickUp": "Pick-up",
+      "dropOff": "Drop off",
+      "noDriver": "No driver",
+      "noRides": "No rides yet"
+    },
+    "notifications": {
+      "title": "Notifications",
+      "clearAll": "Read All",
+      "noNotificationsYet": "No notifications yet",
+      "notificationsWillAppear": "You'll see notifications here when you get new updates",
+      "unreadNotifications": "Unread Notifications"
+    },
+    "paymentMethod": {
+      "title": "Payment Method",
+      "defaultPaymentMethod": "Default Payment Method",
+      "default": "Default",
+      "setDefault": "Set Default",
+      "addNewMethod": "Add New Method",
+      "success": "Success",
+      "defaultUpdated": "Default payment method updated",
+      "editCard": "Edit Card",
+      "editingCard": "Editing {brand} card ending in {number}",
+      "deleteCard": "Delete Card",
+      "removeCardConfirm": "Are you sure you want to remove this card?",
+      "delete": "Delete",
+      "cardRemoved": "Card removed successfully",
+      "addPaymentMethod": "Add Payment Method",
+      "choosePaymentType": "Choose payment method type",
+      "creditCard": "Credit Card",
+      "debitCard": "Debit Card",
+      "expires": "Expires:"
+    },
+    "wallet": {
+      "title": "Wallet",
+      "totalBalance": "Total Balance",
+      "availableForRides": "Available for rides",
+      "addMoney": "Add Money",
+      "transactionHistory": "Transaction History",
+      "addMoneyToWallet": "Add Money to Wallet",
+      "chooseAmount": "Choose an amount or enter custom amount",
+      "moneyAdded": "${amount}.00 has been added to your wallet",
+      "noTransactionsYet": "No Transactions Yet",
+      "transactionHistoryWillAppear": "Your transaction history will appear here",
+      "rewardsPoints": "Rewards Points",
+      "myPoints": "My Points",
+      "redeem": "Redeem",
+      "transactions": {
+        "rideToDowntown": "Ride to Downtown",
+        "rideToAirport": "Ride to Airport",
+        "rideToCityMall": "Ride to City Mall",
+        "walletTopup": "Wallet Top-up",
+        "referralBonus": "Referral Bonus",
+        "tripNumber": "Trip #{number}",
+        "creditCardEnding": "Credit card ending in {number}",
+        "debitCardEnding": "Debit card ending in {number}",
+        "friendSignupBonus": "Friend signup bonus",
+        "hoursAgo": "{count} hours ago",
+        "yesterday": "Yesterday",
+        "daysAgo": "{count} days ago",
+        "weekAgo": "1 week ago",
+        "weeksAgo": "{count} weeks ago"
+      }
+    }
+  },
+  "home": {
+    "couponApplied": "Coupon applied successfully.",
+    "couponNotApplied": "Coupon could not be applied."
+  },
+  "searching": {
+    "sorry": "Sorry",
+    "noDrivers": "No drivers are available right now."
+  },
+  "support": {
+    "chatSupport": {
+      "support": "Support",
+      "online": "Online",
+      "welcomeMessage": "Hello! Welcome to our support chat. How can we help you today?",
+      "howCanIHelp": "I'm here to assist you with any questions or issues you might have.",
+      "autoResponse": "Thank you for your message. Our support team will get back to you shortly",
+      "typing": "Support is typing...",
+      "typeMessage": "Type your message here...",
+      "sendMessage": "Send Message",
+      "chatHistory": "Chat History",
+      "startNewChat": "Start New Chat",
+      "endChat": "End Chat",
+      "rateChat": "Rate this chat",
+      "excellent": "Excellent",
+      "good": "Good",
+      "fair": "Fair",
+      "poor": "Poor",
+      "quickResponses": "Quick Responses",
+      "quickResponse1": "I need help with payment",
+      "quickResponse2": "My ride was cancelled",
+      "quickResponse3": "I have a complaint",
+      "quickResponse4": "How do I change my password?",
+      "justNow": "Just now"
+    },
+    "supportTickets": {
+      "supportTickets": "Support Tickets",
+      "newTicket": "New Ticket",
+      "viewConversation": "View Conversation",
+      "noSupportTickets": "No Support Tickets",
+      "youHaveNotCreatedAnySupportTicketsYet": "You haven't created any support tickets yet.",
+      "createNewTicket": "Create New Ticket",
+      "ticketId": "Ticket ID",
+      "priority": "Priority",
+      "status": "Status",
+      "created": "Created",
+      "high": "High",
+      "medium": "Medium",
+      "low": "Low",
+      "open": "Open",
+      "closed": "Closed",
+      "inProgress": "In Progress",
+      "pending": "Pending",
+      "resolved": "Resolved",
+      "category": "Category",
+      "title": "Title",
+      "description": "Description",
+      "enterTitle": "Enter ticket title",
+      "enterDescription": "Enter ticket description",
+      "submitTicket": "Submit Ticket"
+    }
+  },
+  "payment": {
+    "cancelPayment": "Cancel Payment",
+    "cancelConfirm": "Are you sure you want to cancel the payment?",
+    "cancelled": "Payment Cancelled",
+    "cancelMessage": "Payment was cancelled. You can try again.",
+    "success": "Payment Successful",
+    "successMessage": "Your payment was successful. Redirecting to trip...",
+    "title": "Payment",
+    "error": "Payment URL not available",
+    "loading": "Loading...",
+    "loadError": "Failed to load payment page. Please try again."
+  },
+  "errors": {
+    "error": "Error",
+    "cancel": "Trip cannot be cancelled at this stage.",
+    "tryAgain": "Please try again.",
+    "invalidPassword": "Invalid password",
+    "invalidPhoneNumber": "Invalid phone number",
+    "token_error": "Token already exists for another user",
+    "somethingWentWrong": "An error occurred. Please try again.",
+    "emailAlreadyExists": "Email already exists",
+    "phoneAlreadyExists": "Phone number already exists"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "yes": "Yes",
+    "no": "No",
+    "ok": "OK"
+  }
+}

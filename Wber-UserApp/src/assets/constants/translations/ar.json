@@ -1,0 +1,588 @@
+{
+  "auth": {
+    "signIn": {
+      "title": "تسجيل الدخول",
+      "emailOrPhonePlaceholder": "رقم الهاتف",
+      "passwordPlaceholder": "أدخل كلمة المرور",
+      "forgotPassword": "نسيت كلمة المرور؟",
+      "signInButton": "تسجيل الدخول",
+      "dontHaveAccount": "ليس لديك حساب؟",
+      "signUpLink": "إنشاء حساب",
+      "fillAllFields": "يرجى ملء جميع الحقول"
+    },
+    "signUp": {
+      "title": "إنشاء حساب",
+      "fullNamePlaceholder": "الاسم الكامل",
+      "emailPlaceholder": "البريد الإلكتروني (اختياري)",
+      "phonePlaceholder": "رقم هاتفك المحمول",
+      "passwordPlaceholder": "أدخل كلمة المرور",
+      "confirmPasswordPlaceholder": "تأكيد كلمة المرور",
+      "passwordRequirement": "رقم واحد على الأقل أو رمز خاص",
+      "termsText": "بإنشاء حساب، فإنك توافق على",
+      "termsOfService": "شروط الخدمة",
+      "and": "و",
+      "privacyPolicy": "سياسة الخصوصية",
+      "signUpButton": "إنشاء حساب",
+      "alreadyHaveAccount": "لديك حساب بالفعل؟",
+      "signInLink": "تسجيل الدخول",
+      "enterFullName": "الرجاء إدخال الاسم الكامل",
+      "enterPhoneNumber": "الرجاء إدخال رقم الهاتف",
+      "agreeToTerms": "يجب الموافقة على الشروط والأحكام",
+      "enterPassword": "يرجى إدخال كلمة مرور",
+      "passwordTooShort": "يجب أن تكون كلمة المرور 8 أحرف على الأقل",
+      "passwordRequirementError": "يجب أن تحتوي كلمة المرور على رقم واحد على الأقل أو رمز خاص",
+      "passwordsDoNotMatch": "كلمات المرور غير متطابقة",
+      "referralCodePlaceholder": "رمز الإحالة (اختياري)",
+      "enterReferralCode": "يرجى إدخال رمز الإحالة",
+      "errorTitle": "خطأ",
+      "errorMessage": "حدث خطأ أثناء التسجيل. يرجى المحاولة مرة أخرى."
+    },
+    "verification": {
+      "title": "التحقق من الهاتف",
+      "subtitle": "أدخل رمز التحقق",
+      "backButton": "← رجوع",
+      "didntReceiveCode": "لم تستلم الرمز؟",
+      "resendAgain": "إعادة الإرسال",
+      "verifyButton": "تحقق",
+      "enterCompleteOTP": "يرجى إدخال رمز التحقق كاملاً",
+      "verificationFailed": "فشل التحقق. يرجى المحاولة مرة أخرى.",
+      "otpResent": "تم إعادة إرسال رمز التحقق",
+      "otpResendFailed": "فشل في إعادة إرسال رمز التحقق. يرجى المحاولة مرة أخرى."
+    },
+    "setPassword": {
+      "title": "تعيين كلمة مرور جديدة",
+      "subtitle": "قم بتعيين كلمة المرور الجديدة",
+      "passwordPlaceholder": "أدخل كلمة المرور الجديدة",
+      "confirmPasswordPlaceholder": "تأكيد كلمة المرور",
+      "passwordRequirement": "رقم واحد على الأقل أو رمز خاص",
+      "registerButton": "تسجيل",
+      "enterPassword": "يرجى إدخال كلمة مرور",
+      "passwordTooShort": "يجب أن تكون كلمة المرور 8 أحرف على الأقل",
+      "passwordRequirementError": "يجب أن تحتوي كلمة المرور على رقم واحد على الأقل أو رمز خاص",
+      "passwordsDoNotMatch": "كلمات المرور غير متطابقة",
+      "successTitle": "نجح",
+      "accountCreatedSuccess": "تم إنشاء حسابك بنجاح!",
+      "okButton": "موافق",
+      "errorTitle": "خطأ",
+      "continue": "استمرار",
+      "registrationFailed": "فشل التسجيل. يرجى المحاولة مرة أخرى."
+    },
+    "forgotPassword": {
+      "title": "نسيت كلمة المرور",
+      "emailOrPhonePlaceholder": "رقم الهاتف",
+      "sendOTPButton": "إرسال رمز التحقق",
+      "enterEmailOrPhone": "يرجى إدخال رقم الهاتف"
+    }
+  },
+  "trip": {
+    "sos": "النجدة",
+    "sosModal": {
+      "title": "جهة اتصال الطوارئ",
+      "subtitle": "اختر من تريد الاتصال به",
+      "emergency": "خدمات الطوارئ",
+      "emergencyDesc": "اتصلي بـ 911 للمساعدة الفورية",
+      "support": "دعم التطبيق",
+      "supportDesc": "تواصلي مع فريق الدعم على مدار الساعة",
+      "cancel": "إلغاء"
+    },
+    "searching": {
+      "title": "البحث عن سائق...",
+      "yourLocation": "موقعك",
+      "paymentMethod": "طريقة الدفع",
+      "cancelRide": "إلغاء الرحلة",
+      "cash": "نقداً",
+      "wallet": "المحفظة",
+      "card": "بطاقة"
+    },
+    "rideTracking": {
+      "driverArriving": "السائق تصل خلال",
+      "away": "بعيدة",
+      "paymentMethod": "طريقة الدفع",
+      "cancelRide": "إلغاء الرحلة",
+      "callDriver": "اتصال بالسائق",
+      "messageDriver": "رسالة للسائق",
+      "callingDriver": "جاري الاتصال بـ",
+      "openingWhatsApp": "فتح واتساب...",
+      "whatsappGreeting": "مرحباً!",
+      "cash": "نقداً",
+      "wallet": "المحفظة",
+      "card": "بطاقة"
+    },
+    "trackingTrip": {
+      "driverOnWay": "السائق في الطريق -",
+      "away": "بعيدة",
+      "cash": "نقداً",
+      "wallet": "المحفظة",
+      "card": "بطاقة"
+    },
+    "cancelRide": {
+      "title": "إلغاء الرحلة",
+      "warningText": "يرجى ملاحظة: قد تنطبق رسوم الإلغاء حسب حالة رحلتك.",
+      "instructionTitle": "لماذا تريد إلغاء هذه الرحلة؟",
+      "instructionText": "اختر سبباً أدناه لمساعدتنا في تحسين خدمتنا.",
+      "reasons": {
+        "driverTakingTooLong": "السائق يستغرق وقتاً طويلاً",
+        "driverTakingTooLongDesc": "السائق لم تصل بعد",
+        "driverWrongDirection": "السائق يسير في الاتجاه الخاطئ",
+        "driverWrongDirectionDesc": "السائق يتجه في الاتجاه الخاطئ",
+        "needToCancel": "أريد الإلغاء",
+        "needToCancelDesc": "غيرت رأيي بشأن الرحلة",
+        "driverBehavior": "سلوك السائق",
+        "driverBehaviorDesc": "قلق بشأن سلوك السائق",
+        "safetyConcern": "مخاوف أمنية",
+        "safetyConcernDesc": "مشكلة في السلامة أو حالة المركبة",
+        "otherReason": "سبب آخر",
+        "otherReasonDesc": "يرجى التحديد أدناه"
+      },
+      "otherReasonLabel": "يرجى إخبارنا بالمزيد",
+      "otherReasonPlaceholder": "قدم تفاصيل حول سببك...",
+      "cancellationPolicy": "سياسة الإلغاء",
+      "freeCancellation": "إلغاء مجاني إذا تم الإلغاء خلال دقيقتين من الحجز",
+      "cancellationFee": "تطبق رسوم الإلغاء بعد وصول السائق",
+      "cancelRideButton": "إلغاء الرحلة",
+      "cancelling": "جاري الإلغاء...",
+      "keepRide": "الاحتفاظ بالرحلة",
+      "selectReasonError": "يرجى اختيار سبب للإلغاء",
+      "provideDetailsError": "يرجى تقديم تفاصيل لسببك",
+      "rideCancelled": "تم إلغاء الرحلة",
+      "rideCancelledMessage": "تم إلغاء رحلتك.",
+      "reason": "السبب:",
+      "okButton": "موافق",
+      "genericError": "فشل إلغاء الرحلة. يرجى المحاولة مرة أخرى."
+    },
+    "shareTrip": {
+      "title": "مشاركة الرحلة",
+      "shareWith": "مشاركة مع",
+      "shareVia": "مشاركة عبر",
+      "tripDetails": "تفاصيل الرحلة",
+      "pickupLocation": "موقع الانطلاق",
+      "destinationLocation": "موقع الوجهة",
+      "estimatedFare": "التكلفة المقدرة",
+      "driverName": "اسم السائق",
+      "driverPhone": "هاتف السائق",
+      "vehicleInfo": "معلومات المركبة",
+      "eta": "الوقت المتوقع للوصول",
+      "tripId": "رقم الرحلة",
+      "shareMessage": "أنا أستقل رحلة مع DRAVO!\n\n📍 الانطلاق: {pickup}\n🎯 الوجهة: {destination}\n💰 التكلفة المقدرة: ${fare}\n👨‍💼 السائق: {driverName}\n📱 هاتف السائق: {driverPhone}\n🚗 المركبة: {vehicleInfo}\n⏰ الوقت المتوقع: {eta}\n🆔 رقم الرحلة: {tripId}\n\nتتبع رحلتي في الوقت الفعلي!",
+      "shareOptions": {
+        "whatsapp": "واتساب",
+        "sms": "رسالة نصية",
+        "email": "بريد إلكتروني",
+        "copyLink": "نسخ الرابط",
+        "more": "المزيد"
+      },
+      "copiedToClipboard": "تم نسخ تفاصيل الرحلة إلى الحافظة",
+      "shareSuccess": "تم مشاركة الرحلة بنجاح",
+      "shareError": "فشل في مشاركة الرحلة"
+    },
+    "success": {
+      "title": "تمت الرحلة!",
+      "subtitle": "شكراً لاختيارك خدمتنا",
+      "tripSummary": "ملخص الرحلة",
+      "pickup": "موقع الانطلاق",
+      "destination": "الوجهة",
+      "duration": "مدة الرحلة",
+      "paymentMethod": "طريقة الدفع",
+      "driverInfo": "معلومات السائق",
+      "reviews": "تقييمات",
+      "fareSummary": "ملخص التكلفة",
+      "baseFare": "التكلفة الأساسية",
+      "distance": "تكلفة المسافة",
+      "time": "تكلفة الوقت",
+      "total": "المجموع",
+      "rateDriver": "تقييم السائق",
+      "done": "تم"
+    },
+    "rating": {
+      "title": "قيمي سائقتك",
+      "subtitle": "كيف كانت رحلتك مع {driverName}؟",
+      "driverInfo": "معلومات السائق",
+      "rateExperience": "قيمي تجربتك",
+      "ratings": {
+        "poor": "ضعيف",
+        "fair": "مقبول",
+        "good": "جيد",
+        "veryGood": "جيد جداً",
+        "excellent": "ممتاز"
+      },
+      "selectTags": "اختر العلامات (اختياري)",
+      "tags": {
+        "friendly": "ودودة",
+        "safe": "سائق آمنة",
+        "clean": "مركبة نظيفة",
+        "punctual": "منضبطة",
+        "helpful": "مفيدة",
+        "professional": "محترفة"
+      },
+      "addComment": "أضفي تعليق (اختياري)",
+      "commentPlaceholder": "أخبرينا عن تجربتك...",
+      "submit": "إرسال التقييم",
+      "skip": "تخطي",
+      "success": "شكراً لك على تقييمك!"
+    }
+  },
+  "settings": {
+    "changePassword": {
+      "title": "تغيير كلمة المرور",
+      "description": "تأكد من استخدام كلمة مرور قوية وفريدة ومختلفة عن كلمات المرور السابقة.",
+      "currentPassword": "كلمة المرور الحالية",
+      "currentPasswordPlaceholder": "أدخل كلمة المرور الحالية",
+      "newPassword": "كلمة المرور الجديدة",
+      "newPasswordPlaceholder": "أدخل كلمة مرور جديدة",
+      "confirmPassword": "تأكيد كلمة المرور",
+      "confirmPasswordPlaceholder": "أعد إدخال كلمة المرور الجديدة",
+      "strength": "القوة:",
+      "passwordRequirements": "متطلبات كلمة المرور",
+      "atLeast8Chars": "8 أحرف على الأقل",
+      "mixCase": "مزيج من الأحرف الكبيرة والصغيرة",
+      "atLeastOneNumber": "رقم واحد على الأقل",
+      "atLeastOneSpecial": "رمز خاص واحد على الأقل (!@#$%^&*)",
+      "passwordsMatch": "كلمات المرور متطابقة",
+      "passwordsDoNotMatch": "كلمات المرور غير متطابقة",
+      "updatePassword": "تحديث كلمة المرور",
+      "updating": "جاري التحديث...",
+      "cancel": "إلغاء",
+      "enterCurrentPassword": "يرجى إدخال كلمة المرور الحالية",
+      "enterNewPassword": "يرجى إدخال كلمة مرور جديدة",
+      "passwordTooShort": "يجب أن تكون كلمة المرور 8 أحرف على الأقل",
+      "passwordMustBeDifferent": "يجب أن تكون كلمة المرور الجديدة مختلفة عن الحالية",
+      "confirmNewPassword": "يرجى تأكيد كلمة المرور الجديدة",
+      "passwordsDoNotMatchError": "كلمات المرور غير متطابقة",
+      "successTitle": "نجح",
+      "passwordChangedSuccess": "تم تغيير كلمة المرور بنجاح",
+      "okButton": "موافق",
+      "errorTitle": "خطأ",
+      "passwordChangeFailed": "فشل تغيير كلمة المرور. يرجى المحاولة مرة أخرى.",
+      "strengthLevels": {
+        "weak": "ضعيفة",
+        "fair": "متوسطة",
+        "good": "جيدة",
+        "strong": "قوية"
+      }
+    },
+    "privacyPolicy": {
+      "title": "سياسة الخصوصية",
+      "headerText": "خصوصيتك مهمة بالنسبة لنا",
+      "lastUpdated": "آخر تحديث: يناير 2024",
+      "footerText": "باستخدام تطبيقنا، فإنك توافق على سياسة الخصوصية هذه.",
+      "version": "الإصدار 1.0",
+      "sections": {
+        "informationWeCollect": {
+          "title": "المعلومات التي نجمعها",
+          "content": "نجمع المعلومات التي تقدمها لنا مباشرة، مثل:\n\n• معلومات التعريف الشخصية (الاسم، البريد الإلكتروني، رقم الهاتف)\n• بيانات الموقع لتقديم خدمات الركوب\n• معلومات الدفع لمعالجة المعاملات\n• معلومات الجهاز وتحليلات الاستخدام\n• سجلات التواصل والملاحظات\n\nهذه المعلومات تساعدنا في تقديم وتحسين وتخصيص خدماتنا."
+        },
+        "disclaimer": {
+          "title": "اخلاء المسؤولية",
+          "content": "إخلاء المسؤولية يُعد هذا التطبيق منصة تقنية وسيطة تهدف إلى تسهيل التواصل بين المستخدمين (الركاب) ومقدمي الخدمة (السائقين)، ولا يُعد التطبيق أو مالكوه أو مشغلوه طرفًا في أي اتفاق أو علاقة تعاقدية مباشرة بين الطرفين. جميع خدمات النقل المقدمة عبر التطبيق يتم تنفيذها بشكل مستقل من قبل السائقين المسجلين، ويقر المستخدم بأن التطبيق لا يتحمل أي مسؤولية قانونية أو مالية أو تعويضية ناتجة عن: \n● أي تصرف أو إهمال أو مخالفة تصدر من السائق أو المستخدم \n● الحوادث المرورية، أو التأخير، أو إلغاء الرحلات \n● قدان أو تلف المتعلقات الشخصية \n● أي نزاع ينشأ بين المستخدم والسائق \n كما لا يضمن التطبيق دقة أو اكتمال أو استمرارية الخدمة، ويحق له إيقاف أو تعليق الخدمة في أي وقت دون إشعار مسبق. باستخدامك لهذا التطبيق، فإنك تقر وتوافق على تحمل كامل المسؤولية الناتجة عن استخدامك للخدمة، وتوافق على إخلاء مسؤولية إدارة التطبيق ومطوريه من أي مطالبات أو أضرار مباشرة أو غير مباشرة."
+        },
+        "howWeUseInformation": {
+          "title": "كيفية استخدام معلوماتك",
+          "content": "نستخدم المعلومات المجمعة من أجل:\n\n• تقديم وتحسين خدمات مشاركة الركوب\n• معالجة المدفوعات والتعامل مع النزاعات\n• إرسال الاتصالات المعاملاتية والتسويقية\n• ضمان أمان الحساب ومنع الاحتيال\n• الامتثال للالتزامات القانونية\n• تحسين تجربة المستخدم من خلال التحليلات\n\nنحن لا نبيع معلوماتك الشخصية لأطراف ثالثة أبداً."
+        },
+        "dataSecurity": {
+          "title": "أمان البيانات",
+          "content": "نطبق تدابير أمنية معيارية في الصناعة تشمل:\n\n• تشفير البيانات الحساسة في العبور وفي الراحة\n• آليات المصادقة الآمنة\n• عمليات تدقيق أمنية منتظمة وتقييمات الثغرات\n• وصول محدود للمعلومات الشخصية من قبل الموظفين المصرح لهم\n• تخزين كلمات المرور الآمن باستخدام خوارزميات التشفير\n\nومع ذلك، لا توجد طريقة نقل عبر الإنترنت آمنة بنسبة 100%."
+        },
+        "privacyRights": {
+          "title": "حقوق الخصوصية الخاصة بك",
+          "content": "لديك الحق في:\n\n• الانطلاق إلى معلوماتك الشخصية\n• تصحيح البيانات غير الدقيقة\n• طلب حذف حسابك وبياناتك\n• إلغاء الاشتراك في الاتصالات التسويقية\n• تحميل نسخة من بياناتك\n• تقديم شكاوى للسلطات ذات الصلة\n\nاتصل بفريق الخصوصية لدينا لممارسة هذه الحقوق."
+        },
+        "cookiesAndTracking": {
+          "title": "ملفات تعريف الارتباط والتتبع",
+          "content": "نستخدم ملفات تعريف الارتباط والتقنيات المماثلة من أجل:\n\n• تذكر تفضيلاتك\n• تحليل أنماط استخدام التطبيق\n• منع الأنشطة الاحتيالية\n• تحسين تجربة المستخدم\n• تقديم محتوى مخصص\n\nيمكنك التحكم في تفضيلات ملفات تعريف الارتباط من خلال إعدادات جهازك."
+        },
+        "thirdPartyServices": {
+          "title": "خدمات الطرف الثالث",
+          "content": "قد نشارك المعلومات مع الشركاء الموثوقين:\n\n• معالجات الدفع لمعالجة المعاملات\n• مقدمي التحليلات لتحسين الخدمة\n• مقدمي خدمات السحابة لتخزين البيانات\n• خدمات الطوارئ إذا كان ذلك مطلوباً قانونياً\n\nهؤلاء الشركاء ملزمون تعاقدياً بحماية بياناتك."
+        },
+        "dataRetention": {
+          "title": "الاحتفاظ بالبيانات",
+          "content": "نحتفظ بالمعلومات الشخصية من أجل:\n\n• طالما كانت هناك حاجة لتقديم الخدمات\n• المتطلبات القانونية والامتثال\n• أغراض حل النزاعات\n• تاريخ الحساب وسجلات المعاملات\n\nيمكنك طلب حذف البيانات، مع مراعاة الالتزامات القانونية."
+        },
+        "childrensPrivacy": {
+          "title": "خصوصية الأطفال",
+          "content": "خدماتنا غير موجهة للأطفال دون سن 18. نحن لا نجمع معلومات شخصية من القاصرين عن علم. إذا علمنا أن طفلاً قدم معلومات، فسنتخذ خطوات لحذف هذه المعلومات على الفور.\n\nيجب على الآباء أو الأوصياء المهتمين بجمع المعلومات الاتصال بنا فوراً."
+        },
+        "policyUpdates": {
+          "title": "تحديثات السياسة",
+          "content": "قد نحدث سياسة الخصوصية هذه بشكل دوري. ستكون التغييرات:\n\n• منشورة على هذه الشاشة مع تاريخ التحديث\n• موجهة إليك عبر البريد الإلكتروني للتغييرات المهمة\n• سارية عند النشر ما لم يُذكر خلاف ذلك\n• تخضع لاستخدامك المستمر الذي يشكل قبولاً\n\nراجع هذه السياسة بانتظام للحصول على التحديثات."
+        },
+        "contact": {
+          "title": "معلومات الاتصال",
+          "content": "إذا كان لديك أي أسئلة حول سياسة الخصوصية هذه أو ممارسات البيانات الخاصة بنا، يرجى الاتصال بنا على: الهاتف: +962775116201، العنوان: عمان، الأردن. سنرد على استفساراتك خلال 48 ساعة."
+        }
+      }
+    }
+  },
+  "app": {
+    "noInternetConnection": "لا يوجد اتصال بالإنترنت",
+    "currency": "د.أ",
+    "common": {
+      "saved": "تم الحفظ"
+    },
+    "feedback": {
+      "title": "أعطنا رأيك",
+      "feedbackType": "ما نوع التعليق؟",
+      "generalFeedback": "تعليق عام",
+      "reportBug": "الإبلاغ عن خطأ",
+      "featureRequest": "طلب ميزة",
+      "experience": "التجربة",
+      "rateExperience": "كيف تقيم تجربتك؟",
+      "feedbackTitle": "عنوان التعليق",
+      "feedbackTitlePlaceholder": "أدخل عنوان التعليق",
+      "tellUsMore": "أخبرنا المزيد (اختياري)",
+      "tellUsMorePlaceholder": "شارك أفكارك واقتراحاتك...",
+      "addAttachments": "إضافة مرفقات (اختياري)",
+      "addPhotoOrFile": "إضافة صورة أو ملف",
+      "filesAttached": "ملف(ات) مرفق",
+      "infoMessage": "تعليقاتك تساعدنا في تحسين التطبيق. يرجى أن تكون مفصلاً قدر الإمكان.",
+      "submitFeedback": "إرسال التعليق",
+      "submitting": "جاري الإرسال...",
+      "cancel": "إلغاء",
+      "attachmentAdded": "تم إضافة صورة/ملف للتعليق",
+      "incompleteTitle": "غير مكتمل",
+      "fillTitleDescription": "يرجى ملء العنوان والوصف",
+      "thankYou": "شكراً لك!",
+      "feedbackSubmitted": "تم إرسال تعليقك بنجاح. نقدر مدخلاتك!",
+      "okButton": "موافق"
+    },
+    "home": {
+      "destinationLocation": "موقع الوجهة",
+      "pickupLocation": "موقع الانطلاق",
+      "searchDestination": "البحث عن الوجهة...",
+      "searchPickup": "البحث عن موقع الانطلاق...",
+      "recentDestinations": "الوجهات الأخيرة",
+      "recentPickups": "مواقع الانطلاق الأخيرة",
+      "startingLocation": "موقع البداية",
+      "change": "تغيير",
+      "enterCouponCode": "أدخل رمز الكوبون",
+      "apply": "تطبيق",
+      "confirmPickup": "تأكيد الرحلة",
+      "pleaseSelectVehicle": "يرجى اختيار نوع المركبة",
+      "pleaseSetLocations": "يرجى تعيين مواقع الانطلاق والوجهة",
+      "loadingMap": "جاري تحميل الخريطة...",
+      "destination": "الوجهة",
+      "pickup": "الانطلاق",
+      "error": "خطأ",
+      "ETA_error": "تعذر حساب الوقت المقدر للوصول. يرجى المحاولة مرة أخرى.",
+      "vehicleTypes": {
+        "economy": "اقتصادي",
+        "comfort": "مريح",
+        "premium": "مميز"
+      },
+      "paymentMethods": {
+        "cash": "نقداً",
+        "card": "بطاقة",
+        "wallet": "محفظة"
+      },
+      "chooseFromMap": "اختر من الخريطة"
+    },
+    "locationPicker": {
+      "permissionTitle": "إذن الموقع",
+      "permissionMessage": "يحتاج التطبيق إلى الوصول إلى موقعك للعثور على المواقع القريبة.",
+      "permissionAskLater": "ذكرني لاحقاً",
+      "permissionDeny": "رفض",
+      "permissionAllow": "سماح",
+      "permissionDeniedTitle": "تم رفض الإذن",
+      "permissionDeniedMessage": "تعذر الوصول إلى الموقع.",
+      "errorTitle": "خطأ",
+      "locationError": "تعذر الحصول على الموقع.",
+      "locationUnavailableTitle": "الموقع غير متوفر",
+      "locationUnavailableMessage": "تعذر الحصول على موقعك الحالي. يرجى المحاولة مرة أخرى.",
+      "noLocationSelectedTitle": "لم يتم اختيار موقع",
+      "noLocationSelectedMessage": "يرجى اختيار موقع على الخريطة أو استخدام الموقع الحالي.",
+      "done": "تم",
+      "selectedLocationMarker": "الموقع المحدد"
+    },
+    "myAccount": {
+      "title": "حسابي",
+      "name": "الاسم",
+      "email": "البريد الإلكتروني",
+      "phoneNumber": "رقم الهاتف",
+      "password": "كلمة المرور",
+      "privacyPolicy": "سياسة الخصوصية",
+      "logout": "تسجيل الخروج",
+      "logoutConfirm": "هل أنت متأكد من أنك تريد تسجيل الخروج؟",
+      "cancel": "إلغاء",
+      "save": "حفظ",
+      "nameCannotBeEmpty": "لا يمكن أن يكون الاسم فارغاً",
+      "enterValidEmail": "يرجى إدخال عنوان بريد إلكتروني صحيح",
+      "phoneCannotBeEmpty": "لا يمكن أن يكون رقم الهاتف فارغاً",
+      "error": "خطأ",
+      "deleteAccount": "حذف الحساب",
+      "deleteAccountConfirm": "هل أنت متأكد أنك تريد حذف حسابك؟ لا يمكن التراجع عن هذا الإجراء."
+    },
+    "myCoupons": {
+      "title": "كوبوناتي",
+      "availableCoupons": "الكوبونات المستخدمة",
+      "copyCode": "نسخ الرمز",
+      "useNow": "استخدم الآن",
+      "used": "مستخدم",
+      "couponApplied": "تم تطبيق الكوبون",
+      "couponAppliedMessage": "تم تطبيق كوبونك \"{title}\"!",
+      "noCouponsAvailable": "لا توجد كوبونات مستخدمة",
+      "checkBackLater": "تحقق لاحقاً للحصول على عروض وخصومات حصرية",
+      "fixed": "ثابت",
+      "percentage": "نسبة",
+      "free": "مجانا",
+      "minTripAmount": "حد الرحلة الأدنى",
+      "value": "القيمة",
+      "code": "الرمز"
+    },
+    "myRides": {
+      "title": "رحلاتي",
+      "pickUp": "الانطلاق",
+      "dropOff": "التوصيل",
+      "noDriver": "لا يوجد سائق",
+      "noRides": "لا توجد رحلات بعد"
+    },
+    "notifications": {
+      "title": "الإشعارات",
+      "clearAll": "قراءة الكل",
+      "noNotificationsYet": "لا توجد إشعارات بعد",
+      "notificationsWillAppear": "ستظهر الإشعارات هنا عند الحصول على تحديثات جديدة",
+      "unreadNotifications": "إشعارات غير مقروءة"
+    },
+    "paymentMethod": {
+      "title": "طريقة الدفع",
+      "defaultPaymentMethod": "طريقة الدفع الافتراضية",
+      "default": "افتراضي",
+      "setDefault": "تعيين كافتراضي",
+      "addNewMethod": "إضافة طريقة جديدة",
+      "success": "نجاح",
+      "defaultUpdated": "تم تحديث طريقة الدفع الافتراضية",
+      "editCard": "تعديل البطاقة",
+      "editingCard": "جاري تعديل بطاقة {brand} التي تنتهي بـ {number}",
+      "deleteCard": "حذف البطاقة",
+      "removeCardConfirm": "هل أنت متأكد أنك تريد إزالة هذه البطاقة؟",
+      "delete": "حذف",
+      "cardRemoved": "تمت إزالة البطاقة بنجاح",
+      "addPaymentMethod": "إضافة طريقة دفع",
+      "choosePaymentType": "اختر نوع طريقة الدفع",
+      "creditCard": "بطاقة ائتمان",
+      "debitCard": "بطاقة خصم",
+      "expires": "تنتهي في:"
+    },
+    "wallet": {
+      "title": "المحفظة",
+      "totalBalance": "الرصيد الإجمالي",
+      "availableForRides": "متاح للرحلات",
+      "addMoney": "إضافة رصيد",
+      "transactionHistory": "سجل المعاملات",
+      "addMoneyToWallet": "إضافة رصيد إلى المحفظة",
+      "chooseAmount": "اختر مبلغاً أو أدخل مبلغاً مخصصاً",
+      "moneyAdded": "تمت إضافة {amount}.00 إلى محفظتك",
+      "noTransactionsYet": "لا توجد معاملات بعد",
+      "transactionHistoryWillAppear": "سيظهر سجل معاملاتك هنا",
+      "rewardsPoints": "نقاط المكافآت",
+      "myPoints": "نقاطي",
+      "redeem": "استبدال",
+      "transactions": {
+        "rideToDowntown": "رحلة إلى وسط المدينة",
+        "rideToAirport": "رحلة إلى المطار",
+        "rideToCityMall": "رحلة إلى سيتي مول",
+        "walletTopup": "شحن المحفظة",
+        "referralBonus": "مكافأة الإحالة",
+        "tripNumber": "رحلة رقم {number}",
+        "creditCardEnding": "بطاقة ائتمان تنتهي بـ {number}",
+        "debitCardEnding": "بطاقة خصم تنتهي بـ {number}",
+        "friendSignupBonus": "مكافأة تسجيل صديق",
+        "hoursAgo": "منذ {count} ساعة",
+        "yesterday": "أمس",
+        "daysAgo": "منذ {count} يوم",
+        "weekAgo": "منذ أسبوع",
+        "weeksAgo": "منذ {count} أسبوع"
+      }
+    }
+  },
+  "support": {
+    "chatSupport": {
+      "support": "الدعم",
+      "online": "متصل",
+      "welcomeMessage": "مرحباً! أهلاً بك في دردشة الدعم. كيف يمكننا مساعدتك اليوم؟",
+      "howCanIHelp": "أنا هنا لمساعدتك في أي أسئلة أو مشاكل قد تواجهها.",
+      "autoResponse": "شكراً لك على رسالتك. سيتواصل معك فريق الدعم قريباً. في الوقت الحالي، يمكنك مراجعة قسم الأسئلة الشائعة للحصول على إجابات سريعة.",
+      "typing": "الدعم يكتب...",
+      "typeMessage": "اكتب رسالتك هنا...",
+      "sendMessage": "إرسال الرسالة",
+      "chatHistory": "سجل المحادثة",
+      "startNewChat": "بدء محادثة جديدة",
+      "endChat": "إنهاء المحادثة",
+      "rateChat": "قيّم هذه المحادثة",
+      "excellent": "ممتاز",
+      "good": "جيد",
+      "fair": "مقبول",
+      "poor": "ضعيف",
+      "quickResponses": "ردود سريعة",
+      "quickResponse1": "أحتاج مساعدة في الدفع",
+      "quickResponse2": "تم إلغاء رحلتي",
+      "quickResponse3": "لدي شكوى",
+      "quickResponse4": "كيف أغير كلمة المرور؟",
+      "justNow": "الآن"
+    },
+    "supportTickets": {
+      "supportTickets": "تذاكر الدعم",
+      "newTicket": "تذكرة جديدة",
+      "viewConversation": "عرض المحادثة",
+      "noSupportTickets": "لا توجد تذاكر دعم",
+      "youHaveNotCreatedAnySupportTicketsYet": "لم تقم بإنشاء أي تذاكر دعم بعد.",
+      "createNewTicket": "إنشاء تذكرة جديدة",
+      "ticketId": "رقم التذكرة",
+      "priority": "الأولوية",
+      "status": "الحالة",
+      "created": "تم الإنشاء",
+      "high": "عالي",
+      "medium": "متوسط",
+      "low": "منخفض",
+      "open": "مفتوح",
+      "closed": "مغلق",
+      "inProgress": "قيد التنفيذ",
+      "pending": "في الانتظار",
+      "resolved": "تم الحل",
+      "category": "الفئة",
+      "title": "العنوان",
+      "description": "الوصف",
+      "enterTitle": "أدخل عنوان التذكرة",
+      "enterDescription": "أدخل وصف التذكرة",
+      "submitTicket": "إرسال التذكرة"
+    }
+  },
+  "home": {
+    "couponApplied": "تم تطبيق الكوبون بنجاح.",
+    "couponNotApplied": "تعذر تطبيق الكوبون."
+  },
+  "searching": {
+    "sorry": "عذراً",
+    "noDrivers": "لا يوجد سائقون متاحون حالياً."
+  },
+  "payment": {
+    "cancelPayment": "إلغاء الدفع",
+    "cancelConfirm": "هل أنت متأكد أنك تريد إلغاء الدفع؟",
+    "cancelled": "تم إلغاء الدفع",
+    "cancelMessage": "تم إلغاء الدفع. يمكنك المحاولة مرة أخرى.",
+    "success": "تم الدفع بنجاح",
+    "successMessage": "تم الدفع بنجاح. جاري إعادة التوجيه إلى الرحلة...",
+    "title": "الدفع",
+    "error": "رابط الدفع غير متاح",
+    "loading": "جاري التحميل...",
+    "loadError": "فشل تحميل صفحة الدفع. يرجى المحاولة مرة أخرى."
+  },
+  "errors": {
+    "error": "خطأ",
+    "cancel": "لا يمكن إلغاء الرحلة في هذه المرحلة.",
+    "tryAgain": "يرجى المحاولة مرة أخرى.",
+    "invalidPassword": "كلمة المرور غير صحيحة",
+    "invalidPhoneNumber": "رقم الهاتف غير صحيح",
+    "token_error": "رمز التحقق مستخدم بالفعل لمستخدم آخر",
+    "somethingWentWrong": "حدث خطأ. يرجى المحاولة مرة أخرى.",
+    "emailAlreadyExists": "البريد الإلكتروني مستخدم بالفعل",
+    "phoneAlreadyExists": "رقم الهاتف مستخدم بالفعل"
+  },
+  "common": {
+    "loading": "جاري التحميل...",
+    "error": "خطأ",
+    "yes": "موافق",
+    "no": "لا",
+    "ok": "حسنًا"
+  }
+}

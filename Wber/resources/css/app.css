@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Ensure full height background coverage */
+html, body {
+    background-color: #f5f7fa !important;
+    min-height: 100vh !important;
+}
+
+#app, .app {
+    background-color: #f5f7fa !important;
+    min-height: 100vh !important;
+}
+
+
+select.form-select {
+    background: #ffffff;
+    color: #333333;
+}
+
+input.form-control .select2-selection__rendered {
+    background: #ffffff;
+    color: #333333;
+}
+
+[type='text'],
+input:where(:not([type])),
+[type='email'],
+[type='url'],
+[type='password'],
+[type='number'],
+[type='date'],
+[type='datetime-local'],
+[type='month'],
+[type='search'],
+[type='tel'],
+[type='time'],
+[type='week'],
+[multiple],
+textarea,
+select {
+    background: #ffffff;
+    color: #333333;
+}
